@@ -1,0 +1,352 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+    <title>Our Courses | Rohi eSkills</title>
+
+    <style>
+
+        * {
+            margin: 0;
+            padding: 0;
+            box-sizing: border-box;
+            font-family: Arial, sans-serif;
+        }
+
+        body {
+            background: #f4f8fb;
+            color: #263746;
+        }
+
+        /* Navbar */
+
+        nav {
+            background: white;
+            padding: 20px 8%;
+            display: flex;
+            justify-content: space-between;
+            align-items: center;
+            box-shadow: 0 3px 12px rgba(0,0,0,0.08);
+        }
+
+        .logo {
+            font-size: 26px;
+            font-weight: bold;
+            color: #087f8c;
+        }
+
+        .logo span {
+            color: #173b5e;
+        }
+
+        nav a {
+            text-decoration: none;
+            color: #263746;
+            margin-left: 25px;
+            font-weight: bold;
+        }
+
+        nav a:hover {
+            color: #087f8c;
+        }
+
+        /* Hero */
+
+        .hero {
+            background: linear-gradient(120deg, #173b5e, #087f8c);
+            text-align: center;
+            padding: 65px 20px;
+            color: white;
+        }
+
+        .hero h1 {
+            font-size: 42px;
+            margin-bottom: 15px;
+        }
+
+        .hero p {
+            font-size: 17px;
+            color: #e5f5f5;
+            line-height: 1.7;
+        }
+
+        /* Course Section */
+
+        .courses-section {
+            padding: 60px 8%;
+        }
+
+        .heading {
+            text-align: center;
+            margin-bottom: 40px;
+        }
+
+        .heading h2 {
+            font-size: 30px;
+            color: #173b5e;
+            margin-bottom: 12px;
+        }
+
+        .heading p {
+            color: #718096;
+        }
+
+        .total {
+            display: inline-block;
+            background: #dff5f3;
+            color: #087f8c;
+            padding: 10px 22px;
+            border-radius: 25px;
+            margin-top: 18px;
+            font-weight: bold;
+        }
+
+        /* Cards */
+
+        .course-container {
+            display: grid;
+            grid-template-columns: repeat(auto-fit, minmax(250px, 1fr));
+            gap: 25px;
+        }
+
+        .course-card {
+            background: white;
+            border-radius: 15px;
+            overflow: hidden;
+            box-shadow: 0 5px 20px rgba(0,0,0,0.07);
+            transition: 0.3s;
+            border: 1px solid #e8eef2;
+        }
+
+        .course-card:hover {
+            transform: translateY(-8px);
+            box-shadow: 0 12px 25px rgba(0,0,0,0.12);
+        }
+
+        .card-top {
+            background: linear-gradient(120deg, #087f8c, #173b5e);
+            color: white;
+            padding: 28px;
+            text-align: center;
+        }
+
+        .icon {
+            font-size: 42px;
+            margin-bottom: 12px;
+        }
+
+        .card-top h3 {
+            font-size: 21px;
+        }
+
+        .card-content {
+            padding: 25px;
+        }
+
+        .info {
+            display: flex;
+            justify-content: space-between;
+            padding: 12px 0;
+            border-bottom: 1px solid #edf0f2;
+            color: #687782;
+        }
+
+        .info strong {
+            color: #173b5e;
+        }
+
+        .free {
+            color: #07999b !important;
+        }
+
+        .enroll {
+            display: block;
+            text-align: center;
+            background: #087f8c;
+            color: white;
+            padding: 12px;
+            text-decoration: none;
+            border-radius: 8px;
+            margin-top: 22px;
+            font-weight: bold;
+            transition: 0.3s;
+        }
+
+        .enroll:hover {
+            background: #173b5e;
+        }
+
+        .empty {
+            text-align: center;
+            padding: 30px;
+            color: #718096;
+        }
+
+        /* Footer */
+
+        footer {
+            background: #173b5e;
+            color: white;
+            text-align: center;
+            padding: 22px;
+        }
+
+        @media(max-width: 768px) {
+
+            nav {
+                flex-direction: column;
+                gap: 18px;
+            }
+
+            .hero h1 {
+                font-size: 32px;
+            }
+
+            nav a {
+                margin: 0 7px;
+            }
+
+        }
+
+    </style>
+
+</head>
+
+<body>
+
+    <!-- Navbar -->
+
+    <nav>
+
+        <div class="logo">
+            Rohi <span>eSkills</span>
+        </div>
+
+        <div>
+            <a href="/">Home</a>
+            <a href="/about/">About</a>
+            <a href="/courses/">Courses</a>
+            <a href="/contact/">Contact</a>
+        </div>
+
+    </nav>
+
+
+    <!-- Hero Section -->
+
+    <div class="hero">
+
+        <h1>Explore Our Courses</h1>
+
+        <p>
+            Learn new skills, discover your potential and
+            build your future with digital education.
+        </p>
+
+    </div>
+
+
+    <!-- Courses -->
+
+    <section class="courses-section">
+
+        <div class="heading">
+
+            <h2>Courses in {{ city|title }}</h2>
+
+            <p>Choose your learning path and start today.</p>
+
+            <div class="total">
+                Total Courses: {{ courses|length }}
+            </div>
+
+        </div>
+
+
+        <div class="course-container">
+
+            {% for course in courses %}
+
+            <div class="course-card">
+
+                <div class="card-top">
+
+                    <div class="icon">
+
+                        {% if "PYTHON" in course.name|upper %}
+                            🐍
+                        {% elif "DJANGO" in course.name|upper %}
+                            🌐
+                        {% elif "REACT" in course.name|upper %}
+                            ⚛️
+                        {% else %}
+                            💻
+                        {% endif %}
+
+                    </div>
+
+                    <h3>{{ course.name|upper }}</h3>
+
+                </div>
+
+
+                <div class="card-content">
+
+                    <div class="info">
+                        <span>Duration</span>
+                        <strong>{{ course.weeks }} Weeks</strong>
+                    </div>
+
+
+                    <div class="info">
+                        <span>Course Fee</span>
+
+                        {% if course.fee == 0 %}
+
+                            <strong class="free">Free</strong>
+
+                        {% else %}
+
+                            <strong>Rs. {{ course.fee }}</strong>
+
+                        {% endif %}
+
+                    </div>
+
+
+                    <a href="/contact/" class="enroll">
+                        Enroll Now →
+                    </a>
+
+                </div>
+
+            </div>
+
+            {% empty %}
+
+            <div class="empty">
+                <h3>No Courses Available</h3>
+                <p>New courses will be added soon!</p>
+            </div>
+
+            {% endfor %}
+
+        </div>
+
+    </section>
+
+
+    <!-- Footer -->
+
+    <footer>
+
+        <p>© 2026 Rohi eSkills | All Rights Reserved</p>
+
+    </footer>
+
+</body>
+
+</html>

@@ -1,0 +1,225 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+    <title>Rohi eSkills - Home</title>
+
+    <style>
+
+        * {
+            margin: 0;
+            padding: 0;
+            box-sizing: border-box;
+            font-family: Arial, sans-serif;
+        }
+
+        body {
+            background: #f4f8fb;
+        }
+
+        /* Navbar */
+
+        nav {
+            display: flex;
+            justify-content: space-between;
+            align-items: center;
+            padding: 20px 8%;
+            background: white;
+            box-shadow: 0 3px 15px rgba(0,0,0,0.08);
+        }
+
+        .logo {
+            font-size: 26px;
+            font-weight: bold;
+            color: #087f8c;
+        }
+
+        .logo span {
+            color: #173b5e;
+        }
+
+        nav a {
+            text-decoration: none;
+            color: #263746;
+            margin-left: 25px;
+            font-weight: bold;
+        }
+
+        nav a:hover {
+            color: #07999b;
+        }
+
+        /* Hero Background */
+
+         .hero {
+    height: 580px;
+
+    background:
+        linear-gradient(rgba(10, 20, 50, 0.45), rgba(10, 20, 50, 0.45)),
+        url("https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcQthUYAAgle8JPMjCE8dCSF--jagz8UEHJ46Xg_YePDkA&s=10");
+
+    background-size: cover;
+    background-position: center;
+    background-repeat: no-repeat;
+
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    text-align: center;
+    padding: 25px;
+}
+
+        .hero-content {
+            max-width: 750px;
+            color: white;
+        }
+
+        .hero h1 {
+            font-size: 46px;
+            margin-bottom: 22px;
+        }
+
+        .hero h1 span {
+            color: #50d6ce;
+        }
+
+        .hero p {
+            font-size: 18px;
+            line-height: 1.8;
+            color: #eeeeee;
+            margin-bottom: 30px;
+        }
+
+        .btn {
+            display: inline-block;
+            padding: 14px 32px;
+            background: #07999b;
+            color: white;
+            text-decoration: none;
+            border-radius: 30px;
+            font-weight: bold;
+            transition: 0.3s;
+        }
+
+        .btn:hover {
+            background: #056c75;
+            transform: translateY(-3px);
+        }
+
+        /* Small Introduction */
+
+        .intro {
+            text-align: center;
+            padding: 55px 20px;
+        }
+
+        .intro h2 {
+            font-size: 30px;
+            color: #173b5e;
+            margin-bottom: 15px;
+        }
+
+        .intro p {
+            max-width: 750px;
+            margin: auto;
+            color: #687782;
+            font-size: 16px;
+            line-height: 1.8;
+        }
+
+        /* Footer */
+
+        footer {
+            background: #173b5e;
+            color: white;
+            text-align: center;
+            padding: 18px;
+        }
+
+        @media(max-width: 768px) {
+
+            nav {
+                flex-direction: column;
+                gap: 18px;
+            }
+
+            nav a {
+                margin: 0 8px;
+            }
+
+            .hero h1 {
+                font-size: 32px;
+            }
+
+            .hero p {
+                font-size: 15px;
+            }
+        }
+
+    </style>
+
+</head>
+
+<body>
+
+    <nav>
+
+        <div class="logo">
+            Rohi <span>eSkills</span>
+        </div>
+
+        <div>
+            <a href="/">Home</a>
+            <a href="/about/">About</a>
+            <a href="/courses/">Courses</a>
+            <a href="/contact/">Contact</a>
+        </div>
+
+    </nav>
+
+
+    <div class="hero">
+
+        <div class="hero-content">
+
+            <h1>
+                Welcome to <span>Rohi eSkills</span>
+            </h1>
+
+            <p>
+                In collaboration with Pakistan Software Export Board (PSEB),
+                empowering learners through digital education, modern
+                technology and professional skills.
+            </p>
+
+            <a href="/courses/" class="btn">
+                Explore Courses →
+            </a>
+
+        </div>
+
+    </div>
+
+
+    <div class="intro">
+
+        <h2>Learn Today, Lead Tomorrow</h2>
+
+        <p>
+            Discover new opportunities, develop your digital skills
+            and prepare yourself for a successful future in technology.
+        </p>
+
+    </div>
+
+
+    <footer>
+        © 2026 Rohi eSkills | All Rights Reserved
+    </footer>
+
+</body>
+
+</html>

@@ -1,0 +1,329 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+    <title>Contact Us | Rohi eSkills</title>
+
+    <style>
+
+        * {
+            margin: 0;
+            padding: 0;
+            box-sizing: border-box;
+            font-family: Arial, sans-serif;
+        }
+
+        body {
+            background: #f4f8fb;
+            color: #263746;
+        }
+
+        /* Navbar */
+
+        nav {
+            background: white;
+            padding: 20px 8%;
+            display: flex;
+            justify-content: space-between;
+            align-items: center;
+            box-shadow: 0 3px 15px rgba(0,0,0,0.07);
+        }
+
+        .logo {
+            font-size: 26px;
+            font-weight: bold;
+            color: #087f8c;
+        }
+
+        .logo span {
+            color: #173b5e;
+        }
+
+        nav a {
+            text-decoration: none;
+            color: #263746;
+            margin-left: 25px;
+            font-weight: bold;
+            transition: 0.3s;
+        }
+
+        nav a:hover {
+            color: #087f8c;
+        }
+
+        /* Hero Section */
+
+        .hero {
+            background: linear-gradient(120deg, #173b5e, #087f8c);
+            text-align: center;
+            padding: 60px 20px;
+            color: white;
+        }
+
+        .hero h1 {
+            font-size: 42px;
+            margin-bottom: 15px;
+        }
+
+        .hero p {
+            font-size: 17px;
+            color: #e5f5f5;
+            line-height: 1.7;
+        }
+
+        /* Contact Section */
+
+        .contact-section {
+            padding: 60px 8%;
+            display: flex;
+            justify-content: center;
+            align-items: center;
+        }
+
+        .contact-container {
+            width: 100%;
+            max-width: 600px;
+            background: white;
+            padding: 40px;
+            border-radius: 18px;
+            box-shadow: 0 8px 30px rgba(0,0,0,0.08);
+        }
+
+        .contact-container h2 {
+            text-align: center;
+            color: #173b5e;
+            font-size: 28px;
+            margin-bottom: 12px;
+        }
+
+        .contact-container .subtitle {
+            text-align: center;
+            color: #718096;
+            margin-bottom: 30px;
+            line-height: 1.6;
+        }
+
+        /* Form */
+
+        .form-group {
+            margin-bottom: 20px;
+        }
+
+        .form-group label {
+            display: block;
+            margin-bottom: 8px;
+            color: #173b5e;
+            font-weight: bold;
+            font-size: 15px;
+        }
+
+        input, textarea {
+            width: 100%;
+            padding: 14px;
+            border: 1px solid #dce5eb;
+            border-radius: 9px;
+            font-size: 15px;
+            outline: none;
+            transition: 0.3s;
+            background: #f9fbfc;
+        }
+
+        input:focus, textarea:focus {
+            border-color: #087f8c;
+            box-shadow: 0 0 0 3px rgba(8,127,140,0.10);
+            background: white;
+        }
+
+        textarea {
+            resize: vertical;
+        }
+
+        /* Submit Button */
+
+        button {
+            width: 100%;
+            padding: 15px;
+            background: linear-gradient(120deg, #087f8c, #173b5e);
+            color: white;
+            border: none;
+            border-radius: 9px;
+            font-size: 17px;
+            font-weight: bold;
+            cursor: pointer;
+            transition: 0.3s;
+        }
+
+        button:hover {
+            opacity: 0.9;
+            transform: translateY(-3px);
+        }
+
+        /* Footer */
+
+        footer {
+            background: #173b5e;
+            color: white;
+            text-align: center;
+            padding: 23px;
+        }
+
+        footer p {
+            color: #dce8f0;
+        }
+
+        /* Responsive */
+
+        @media(max-width: 768px) {
+
+            nav {
+                flex-direction: column;
+                gap: 18px;
+            }
+
+            nav a {
+                margin: 0 7px;
+            }
+
+            .hero h1 {
+                font-size: 32px;
+            }
+
+            .contact-container {
+                padding: 25px;
+            }
+
+        }
+
+    </style>
+
+</head>
+
+<body>
+
+    <!-- Navbar -->
+
+    <nav>
+
+        <div class="logo">
+            Rohi <span>eSkills</span>
+        </div>
+
+        <div>
+            <a href="/">Home</a>
+            <a href="/about/">About</a>
+            <a href="/courses/">Courses</a>
+            <a href="/contact/">Contact</a>
+        </div>
+
+    </nav>
+
+
+    <!-- Hero Section -->
+
+    <div class="hero">
+
+        <h1>Get In Touch</h1>
+
+        <p>
+            We'd love to hear from you!
+            Have questions? Send us a message.
+        </p>
+
+    </div>
+
+
+    <!-- Contact Form -->
+
+    <section class="contact-section">
+
+        <div class="contact-container">
+
+            <h2>Contact Us</h2>
+
+            <p class="subtitle">
+                Have any questions or want to know more about our courses?
+                Fill out the form below.
+            </p>
+
+
+            <form>
+
+                <div class="form-group">
+
+                    <label>Your Name</label>
+
+                    <input
+                        type="text"
+                        placeholder="Enter your full name"
+                        required
+                    >
+
+                </div>
+
+
+                <div class="form-group">
+
+                    <label>Email Address</label>
+
+                    <input
+                        type="email"
+                        placeholder="Enter your email"
+                        required
+                    >
+
+                </div>
+
+
+                <div class="form-group">
+
+                    <label>Contact Number</label>
+
+                    <input
+                        type="tel"
+                        placeholder="Enter your contact number"
+                        required
+                    >
+
+                </div>
+
+
+                <div class="form-group">
+
+                    <label>Your Message</label>
+
+                    <textarea
+                        rows="5"
+                        placeholder="Write your message here..."
+                        required
+                    ></textarea>
+
+                </div>
+
+
+                <button type="submit">
+                    Send Message →
+                </button>
+
+            </form>
+
+        </div>
+
+    </section>
+
+
+    <!-- Footer -->
+
+    <footer>
+
+        <p>
+            © 2026 Rohi eSkills | All Rights Reserved
+        </p>
+
+    </footer>
+
+</body>
+
+</html>
